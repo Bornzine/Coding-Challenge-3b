@@ -1,1 +1,1 @@
-# Coding-Challenge-3b
+# Coding-Challenge-3b This assignment goes over modeling the inventory, managing inventory changes, creating and processing orders, and as well giving insights for inventory.
